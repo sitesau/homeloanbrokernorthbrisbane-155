@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1068,
+  "structure": "umbrella",
+  "slug": "homeloanbrokernorthbrisbane-155",
+  "project": "mortgage-broker-north-brisbane-how-to-choose-4fa32064fafd20f0f7",
+  "parent_t1_ref": "homeloanbrokernorthbrisbane-012",
+  "node_role": "buffer",
+  "money_target": "homeloanbrokernorthbrisbane.com.au",
+  "primary_kw": "mortgage broker north brisbane how to choose",
+  "intended_url": "https://sitesau.github.io/homeloanbrokernorthbrisbane-155/",
+  "tier": "T2",
+  "writeback_nonce": "4df451cce507ab02",
+  "links": [
+    {
+      "target_url": "https://sites-e470-1.web.app/mortgage-broker-north-brisbane-012/",
+      "anchor": "more on mortgage broker north brisbane",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "partial"
+    }
+  ]
+}
